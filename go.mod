@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	cloud.google.com/go/logging v1.22.0
-	github.com/strongo/logus v0.4.10
+	github.com/strongo/logus v0.4.11
 	google.golang.org/api v0.319.0
 	google.golang.org/grpc v1.86.0
 )
